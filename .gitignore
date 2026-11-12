@@ -1,0 +1,26 @@
+# Publish allowlist: internal work and new files are ignored by default.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/call-for-participation.html
+!/schedule.html
+!/publications.html
+!/keynote.html
+!/previous-events.html
+!/styles/
+/styles/*
+!/styles/main.css
+!/scripts/
+/scripts/*
+!/scripts/load-content.js
+!/data/
+/data/*
+!/data/workshops.csv
+!/data/key-dates.csv
+!/data/topics.csv
+!/data/guidelines.csv
+!/data/organizers.csv
+!/data/program-committee.csv
+!/data/schedule.csv
+!/data/previous-events.csv
