@@ -1,1 +1,8 @@
 id,title,description
+1,Design perspectives of HCAI4IDS,How do we design to support joint immersive data sensemaking for single or multiple users and AI agents in shared immersive spaces for visual analytics tasks?
+2,Embodied and multimodal human–AI interaction in IA,"How should immersive analytics (IA) systems interpret gaze, gesture, speech, movement, and other contextual signals while accounting for ambiguous intent, privacy, and accessibility?"
+3,Mixed initiative and agency in IA,"When should AI lead, follow, or step back in IA systems, and how should control shift between users and systems?"
+4,Adaptive AI for IA,"How can AI systems be adapted and personalized to support different stakeholders, user groups, and user experiences?"
+5,Trust calibration,"How can IA systems support calibrated rather than amplified trust, helping users align reliance with actual AI reliability in data sensemaking processes?"
+6,New HCAI4IDS applications,What novel scenarios can HCAI-supported immersive data sensemaking contribute to?
+7,Evaluation approaches,Should we rethink how to evaluate HCAI-supported immersive data sensemaking systems?

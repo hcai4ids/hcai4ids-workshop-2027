@@ -24,3 +24,9 @@
 !/data/program-committee.csv
 !/data/schedule.csv
 !/data/previous-events.csv
+!/images/
+/images/*
+!/images/hero.svg
+!/images/organizers/
+/images/organizers/*
+!/images/organizers/*.jpg

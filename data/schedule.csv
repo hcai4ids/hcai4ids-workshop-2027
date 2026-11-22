@@ -1,1 +1,9 @@
 id,time,activity,description
+1,09:00–09:15,Workshop introduction,"Opening and introduction to the workshop theme, goals, and agenda."
+2,09:15–10:00,Interactive discussion,Organizers and audience discuss the workshop topic together.
+3,10:00–10:30,Paper presentations I,Participants with accepted papers present their work (10 minutes each).
+4,10:30–11:00,Coffee break,"Networking, with potential demos."
+5,11:00–11:30,Paper presentations II,Participants with accepted papers present their work.
+6,11:30–12:20,Theme-based group work,Discussion in smaller groups of 3–4 participants.
+7,12:20–12:30,Cross-group reporting and discussion,Each group shares its outcomes with all participants.
+8,12:30,Lunch,Networking continues over lunch.
