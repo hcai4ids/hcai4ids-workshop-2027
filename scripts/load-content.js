@@ -71,7 +71,7 @@ const renderers = {
             ? `<details class="person"><summary>${head}</summary><p>${about}</p></details>`
             : `<div class="person"><div class="person-head">${head}</div></div>`;
     }).join('')}</div>` : empty('The organizing team will be announced.'),
-    committee: rows => rows.length ? `<ul class="plain-list">${rows.map(row => `<li>${escapeHTML(row.name)}${row.affiliation ? `, <span class="muted">${escapeHTML(row.affiliation)}</span>` : ''}</li>`).join('')}</ul>` : empty('Program committee members will be announced.'),
+    committee: rows => rows.length ? `<ul class="plain-list">${rows.map(row => `<li>${escapeHTML(row.name)}${row.affiliation ? `, <span class="muted">${escapeHTML(row.affiliation)}</span>` : ''}</li>`).join('')}</ul>` : '<p>TBD</p>',
     schedule: rows => rows.length ? `<ol class="schedule">${rows.map(row => `<li><time>${escapeHTML(row.time)}</time><div><strong>${escapeHTML(row.activity)}</strong>${row.description ? `<span>${escapeHTML(row.description)}</span>` : ''}</div></li>`).join('')}</ol>` : empty('The programme will be announced.'),
     previous: rows => rows.length ? `<ul class="plain-list">${rows.map(row => {
         const url = safeURL(row.url);
